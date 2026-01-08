@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVER PEAC SHIZUOKA</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #0a0a0a;
+            color: white;
+        }
+
+        /* ヘッダー（ロゴ入り） */
+        header {
+            background: #000000;
+            padding: 12px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #00aaff;
+        }
+
+        header img {
+            height: 45px;      /* ロゴサイズ */
+            width: auto;
+        }
+
+        nav a {
+            margin-left: 18px;
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #00aaff;
+            transition: 0.2s;
+        }
+
+        /* セクション */
+        section {
+            padding: 60px 25px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            border-left: 5px solid #00aaff;
+            padding-left: 10px;
+            margin-bottom: 20px;
+            font-size: 26px;
+        }
+
+        .member-box {
+            background: #111;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-left: 3px solid #00aaff;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #222;
+            margin-top: 50px;
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* スマホ対応 */
+        @media (max-width: 700px) {
+            nav a {
+                margin-left: 12px;
+                font-size: 13px;
+            }
+            header img {
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <!-- 透過ロゴをここに配置 -->
+    <img src="logo.png" alt="OVER PEAC LOGO">
+
+    <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#team">TEAM</a>
+        <a href="#schedule">SCHEDULE</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>ABOUT</h2>
+    <p>OVER PEACは静岡を拠点とするeスポーツチームです。FORTNITEを中心に活動し、地域から全国へと発信していきます。</p>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+    <h2>TEAM</h2>
+
+    <div class="member-box">
+        <strong>Founder</strong><br>
+        mixy
+    </div>
+
+    <div class="member-box">
+        <strong>Fortnite Player</strong><br>
+        @Rily_fn_ow<br>
+        @so_s1d<br>
+        @ar1_re<br>
+        @1Romiz<br>
+        @naokigod41<br>
+        @tenkunclip1
+    </div>
+
+    <div class="member-box">
+        <strong>Streamer</strong><br>
+        @lafu1fv<br>
+        @WEATHERfn3<br>
+        @amutaka777
+    </div>
+
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule">
+    <h2>SCHEDULE</h2>
+    <p>現在スケジュールは準備中です。</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>CONTACT</h2>
+    <p>お問い合わせはこちら：</p>
+    <p><strong>Email：</strong> overpeac2026@gmail.com</p>
+</section>
+
+<footer>
+    © 2026 OVER PEAC SHIZUOKA
+</footer>
+
+</body>
+</html>
